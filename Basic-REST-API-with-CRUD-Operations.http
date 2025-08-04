@@ -1,0 +1,6 @@
+@Basic_REST_API_with_CRUD_Operations_HostAddress = http://localhost:5235
+
+GET {{Basic_REST_API_with_CRUD_Operations_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
